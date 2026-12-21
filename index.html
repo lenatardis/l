@@ -1,25 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-    <style>
-        html { margin:0; padding:0;}
-        body { margin:0; padding:0; color:black; background:#fff;}
-        p { margin:0; padding:0 0 15px;}
-        a { color:black;}
-        a:hover { color:black;}
-        * { outline:none;}
-        .wrap {padding:25px 10px 10px;}
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Olena · Archive of early projects</title>
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root { --bg: #ffffff; --text: #1a1a1a; --muted: #6b6b6b; --line: #e6e6e6; --link: #1a1a1a; --tag: #f2f2f2; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #141414; --text: #e8e8e8; --muted: #9a9a9a; --line: #2a2a2a; --link: #e8e8e8; --tag: #222; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 72px 24px 64px; }
+    h1 { font-size: 28px; letter-spacing: -.01em; margin: 0 0 8px; }
+    .lead { color: var(--muted); margin: 0 0 40px; }
+    .lead a { color: var(--link); }
+    ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+    li { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+    h2 { font-size: 18px; margin: 0; }
+    .kind { font-size: 13px; color: var(--muted); white-space: nowrap; }
+    p { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+    .tech { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .tech span { font-size: 12.5px; background: var(--tag); padding: 2px 9px; border-radius: 4px; }
+    .link { display: inline-block; margin-top: 10px; font-size: 15px; font-weight: 600; color: var(--link); text-underline-offset: 3px; }
+    .off { display: inline-block; margin-top: 10px; font-size: 14px; color: var(--muted); font-style: italic; }
+    footer { margin-top: 40px; font-size: 14px; color: var(--muted); }
+    footer a { color: var(--link); }
+  </style>
 </head>
 <body>
-<div class="wrap">
-    <p><a href="https://tutorial.pepper.ai/">Pepper tutorial</a></p>
-    <p><a href="/fitness_foods/">Fitnessfoods</a></p>
-    <p><a href="https://iwishyou.co/ru/cards/?Filter=145"> Cards (Canvas to JPEG Vanilla JS text-editor module)</a></p>
-    <p><a href="https://drive.google.com/file/d/1m3VnTjfVeEqzkoWfR6QSA2oUE3x1kArb/view?usp=drive_link"> Paint 4 fun web image editor (Canvas, React)</a></p>
-    <p><a href="/auto/">Sound</a></p>
-</div>
+<main>
+  <h1>Archive of early projects</h1>
+  <p class="lead">Web apps and websites from my first years in frontend development. Some of them are no longer online; where possible, a copy or a video is linked.</p>
+
+  <ol>
+    <li>
+      <div class="row"><h2>Paint 4 Fun</h2><span class="kind">Web app</span></div>
+      <p>Image editor in the browser: drawing tools and image editing on a canvas.</p>
+      <div class="tech"><span>React</span><span>Canvas API</span></div>
+      <a class="link" href="https://drive.google.com/file/d/1m3VnTjfVeEqzkoWfR6QSA2oUE3x1kArb/view?usp=drive_link" target="_blank" rel="noopener">Watch the video</a>
+    </li>
+    <li>
+      <div class="row"><h2>Greeting cards editor</h2><span class="kind">Web app module</span></div>
+      <p>Text editor module for an online greeting card service: the user writes on a card, and the result is exported from canvas to JPEG.</p>
+      <div class="tech"><span>Vanilla JS</span><span>Canvas API</span></div>
+      <span class="off">The site is no longer online.</span>
+    </li>
+    <li>
+      <div class="row"><h2>Pepper</h2><span class="kind">Website</span></div>
+      <p>Website of Pepper, a virtual personal assistant that schedules meetings from email and messengers.</p>
+      <a class="link" href="https://tutorial.pepper.ai/" target="_blank" rel="noopener">tutorial.pepper.ai</a>
+    </li>
+    <li>
+      <div class="row"><h2>Fitness Food</h2><span class="kind">Landing page</span></div>
+      <p>Landing page for a healthy food delivery cafe, with a request form.</p>
+      <div class="tech"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>jQuery</span></div>
+      <a class="link" href="https://lenatardis.github.io/fitness_foods/" target="_blank" rel="noopener">Open the copy</a>
+    </li>
+    <li>
+      <div class="row"><h2>Baza Avtozvuka</h2><span class="kind">Online store layout</span></div>
+      <p>Product page of a car audio online store: gallery, prices, reviews and related products.</p>
+      <div class="tech"><span>HTML</span><span>CSS</span><span>jQuery</span><span>Slick</span></div>
+      <a class="link" href="https://lenatardis.github.io/auto/" target="_blank" rel="noopener">Open the copy</a>
+    </li>
+  </ol>
+
+  <footer>Current work: <a href="https://lenatardis.github.io/portfolio/">lenatardis.github.io/portfolio</a></footer>
+</main>
 </body>
 </html>
